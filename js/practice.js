@@ -63,3 +63,15 @@ for (const object of objects) {
 
 
 // Task 5: Function with a loop (totalPrice)
+
+function totalPrice(objects) {
+    let total = 0;
+
+    for (const object of objects) {
+        total = total + object.price;
+    }
+
+    return total;
+}
+
+show(`Total: $${totalPrice(objects)}`);
