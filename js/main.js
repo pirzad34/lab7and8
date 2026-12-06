@@ -6,7 +6,7 @@
 
 const pageTitle = document.querySelector("#pageTitle");
 
-pageTitle.textContent = "Life in Ontario";
+pageTitle.textContent = "Campus Cafe";
 
 // - Hide note button (#noteBtn): toggle the class d-none on #note,
 //   change the button text between "Hide note" and "Show note",
